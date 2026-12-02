@@ -1,0 +1,18 @@
+{
+  "name": "doit",
+  "version": "1.0.0",
+  "title": "مكتبة doit للغة APL",
+  "description": "أداة بناء المهام. كلمات عربية للغة APL تلف حزمة doit.",
+  "entry": "doit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "doit"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "doit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-doit"
+}
